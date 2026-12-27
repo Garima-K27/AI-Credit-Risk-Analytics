@@ -261,25 +261,7 @@ AI-Credit-Risk-Analytics/
 
 Keep original datasets unchanged. Do not publish raw or row-level derived data unless competition rules and privacy considerations permit it. Add local raw/processed data and secrets to `.gitignore`; publish source acquisition instructions, profiling scripts, aggregate results, documentation and permitted artifacts. Store API credentials outside the repository.
 
-## 9. Verification checklist and next steps
-
-| Check | Status | Required action |
-|---|---|---|
-| Six accessible CSVs read and counted | Complete | Retain exact counts for Data Inventory |
-| Test target absence and key uniqueness | Complete | Compare schema with train once available |
-| Sample worksheet structure | Complete | Retain sample-only restriction |
-| Selected parent-key uniqueness | Complete for bureau, previous application and test | Check train key and candidate composite keys |
-| Distinct child-key coverage | Partial; unmatched IDs observed | Investigate orphan records and pair consistency |
-| Training CSV schema/row counts/target distribution | Pending | Re-upload or profile full original locally |
-| Official metadata definitions and column count | Pending | Re-upload accessible CSV or XLSX version and compare to headers |
-| Full installment CSV counts and key coverage | Pending | Profile original file locally; no full upload necessary if reproducible counts are supplied |
-| Types, missing values outside IDs, duplicate rows, sentinels, outliers | Pending | Execute full profiling in Data Quality Assessment |
-| Feature definitions, chronology and data leakage | Pending | Validate before modelling |
-| Dataset license/redistribution terms | Pending | Check competition rules before publishing |
-
-**Immediate next deliverable:** `Data_Inventory.md` (Step 3.2), incorporating the verified measurements above and a reproducible local profiling procedure for the missing training, metadata and installment files. Follow with the full data dictionary, analytical feature selection, ER model and data-quality report.
-
-## 10. Conclusion
+## 9. Conclusion
 
 The accessible Home Credit files provide a substantial, multi-grain foundation for the planned end-to-end credit risk analytics project. The data collection is not yet fully verified: the training file and official metadata are inaccessible in this session, the full installment file remains local, and the verified historical files show material parent-key coverage gaps. These limitations are deliberately disclosed so that future insights, models, and GitHub documentation can be supported by reproducible evidence.
 
