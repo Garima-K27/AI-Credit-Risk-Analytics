@@ -9,8 +9,6 @@
 | Domain | Consumer lending / credit risk analytics |
 | Source | [Home Credit Default Risk – Kaggle competition](https://www.kaggle.com/competitions/home-credit-default-risk/data) |
 | Format | Relational CSV files; an Excel installment sample; column-definition metadata |
-| Verification date | 27 December 2026 |
-| Status | Partially verified against uploaded file contents; training data and original metadata still pending |
 
 ## 1. Purpose and business context
 
