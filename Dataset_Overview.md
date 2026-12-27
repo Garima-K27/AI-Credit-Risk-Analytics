@@ -37,7 +37,7 @@ Record counts exclude header rows. File sizes are exact bytes as measured locall
 
 
 | File | Rows | Columns | Size(bytes) |
-|---|---:|---:|---:|---|---|
+|---|---|---|---|
 | `application_train.csv` | 307512 | 122 | 150,696,000 |
 | `application_test.csv` | 48,744 | 121 | 26,567,651 |
 | `bureau.csv` | 1,716,428 | 17 | 170,016,717 |
