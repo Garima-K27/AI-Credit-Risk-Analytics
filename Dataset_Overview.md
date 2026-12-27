@@ -36,7 +36,7 @@ No external copy was substituted for inaccessible uploads. Raw files were not mo
 Record counts exclude header rows. File sizes are exact bytes as measured locally. The term “full upload” means the complete uploaded file was readable, not that it has been checked for equality with the official Kaggle release.
 
 | File | Rows | Columns | Size (bytes)  |
-|---|---:|---:|---:|---|
+|---|---:|---:|---:|---|---|
 | `application_train.csv` | 307512 | 122 expected; unverified | Pending |
 | `application_test.csv` | 48,744 | 121 | 26,567,651 | One current application |
 | `bureau.csv` | 1,716,428 | 17 | 170,016,717 | One external credit account |
@@ -46,8 +46,6 @@ Record counts exclude header rows. File sizes are exact bytes as measured locall
 | `credit_card_balance.csv` | 3,840,312 | 23 | 424,582,605 | One monthly credit-card snapshot |
 | `installments_payments.csv` | 1048576 | 8 expected; sample only verified | 706,171,000 | Installment/payment record |
 | `installments_payments_sample.xlsx` | 1,000 | 8 | 71,655 | Sample installment/payment record |
-| `HomeCredit_columns_description.csv` | Pending | Pending | Pending | Column-definition metadata |
-| `HomeCredit_columns_description.xlsx` | Pending | Pending | Pending | Excel copy of column-definition metadata |
 
 **Measured totals:** 44,576,981 records across the six readable full CSV uploads (1,794,436,313 bytes, approximately 1.79 GB or 1.67 GiB), plus 1,000 sample installment records. This is a sum of records at different grains, not a count of unique customers or total loans. The six CSVs contain 209 physical column occurrences; the installment sample contributes 8. The 217-column sum is not a unique-feature count or a verified count of the complete competition schema.
 
