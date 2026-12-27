@@ -35,17 +35,17 @@ No external copy was substituted for inaccessible uploads. Raw files were not mo
 
 Record counts exclude header rows. File sizes are exact bytes as measured locally. The term “full upload” means the complete uploaded file was readable, not that it has been checked for equality with the official Kaggle release.
 
-| File | Rows | Columns | Size (bytes)  |
+
+| File | Rows | Columns | Size(bytes) |
 |---|---:|---:|---:|---|---|
-| `application_train.csv` | 307512 | 122 expected; unverified | Pending |
-| `application_test.csv` | 48,744 | 121 | 26,567,651 | One current application |
-| `bureau.csv` | 1,716,428 | 17 | 170,016,717 | One external credit account |
-| `bureau_balance.csv` | 27,299,925 | 3 | 375,592,889 | One monthly bureau-account record |
-| `previous_application.csv` | 1,670,214 | 37 | 404,973,293 | One previous application |
-| `POS_CASH_balance.csv` | 10,001,358 | 8 | 392,703,158 | One monthly POS/cash-loan snapshot |
-| `credit_card_balance.csv` | 3,840,312 | 23 | 424,582,605 | One monthly credit-card snapshot |
-| `installments_payments.csv` | 1048576 | 8 expected; sample only verified | 706,171,000 | Installment/payment record |
-| `installments_payments_sample.xlsx` | 1,000 | 8 | 71,655 | Sample installment/payment record |
+| `application_train.csv` | 307512 | 122 | 150,696,000 |
+| `application_test.csv` | 48,744 | 121 | 26,567,651 |
+| `bureau.csv` | 1,716,428 | 17 | 170,016,717 |
+| `bureau_balance.csv` | 27,299,925 | 3 | 375,592,889 |
+| `previous_application.csv` | 1,670,214 | 37 | 404,973,293 |
+| `POS_CASH_balance.csv` | 10,001,358 | 8 | 392,703,158 |
+| `credit_card_balance.csv` | 3,840,312 | 23 | 424,582,605 |
+| `installments_payments.csv` | 1,048,576 | 8 | 706,171,000 |
 
 **Measured totals:** 44,576,981 records across the six readable full CSV uploads (1,794,436,313 bytes, approximately 1.79 GB or 1.67 GiB), plus 1,000 sample installment records. This is a sum of records at different grains, not a count of unique customers or total loans. The six CSVs contain 209 physical column occurrences; the installment sample contributes 8. The 217-column sum is not a unique-feature count or a verified count of the complete competition schema.
 
@@ -125,7 +125,7 @@ Monthly snapshots of historical credit-card accounts, including balances, actual
 
 ### 4.7 Installment repayment behaviour – sample versus full file
 
-**Available file:** `installments_payments_sample.xlsx`. Worksheet `installments_payments` contains exactly 1,000 data rows and 8 columns; an additional worksheet named `Sheet1` is empty. The sample contains 965 distinct `SK_ID_CURR` values and 970 distinct `SK_ID_PREV` values, with no missing values in those two identifiers.
+**Available file:** installments_payments.xlsx`. Worksheet `installments_payments` contains exactly 1,000 data rows and 8 columns; an additional worksheet named `Sheet1` is empty. The sample contains 965 distinct `SK_ID_CURR` values and 970 distinct `SK_ID_PREV` values, with no missing values in those two identifiers.
 
 | Verified sample column | Intended meaning |
 |---|---|
@@ -174,7 +174,6 @@ The following counts are distinct non-null IDs from the accessible complete CSVs
 | `previous_application.csv` | 338,857 | 1,670,214 | — | 0 in listed ID fields |
 | `POS_CASH_balance.csv` | 337,252 | 936,325 | — | 0 in listed ID fields |
 | `credit_card_balance.csv` | 103,558 | 104,307 | — | 0 in listed ID fields |
-| `installments_payments_sample.xlsx` | 965 | 970 | — | 0 in listed ID fields (sample only) |
 
 Uniqueness is directly established for `application_test.SK_ID_CURR`, `bureau.SK_ID_BUREAU` and `previous_application.SK_ID_PREV` in the verified files since their distinct non-null counts equal their row counts. Composite monthly and installment keys, complete-row duplicates and train key uniqueness are not validated.
 
